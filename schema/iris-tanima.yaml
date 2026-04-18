@@ -1,0 +1,9 @@
+subdomain: iris-tanima
+wiki_path: substrate/wiki/iris-tanima/
+guidelines_path: substrate/guidelines/iris-tanima.md
+eval_path: eval/iris-tanima/
+escalation_threshold: 0.75
+answer_format: markdown
+source_citations: true
+red_lines: ["tıbbi teşhis", "klinik tavsiye", "halüsinasyon"]
+scope_keywords: ["iris", "biyometri", "çözünürlük", "shoji", "IJCB", "feature extractor", "derin öğrenme"]

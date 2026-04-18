@@ -1,0 +1,72 @@
+[
+  {
+    "id": "iris-001",
+    "question": "Shoji ve ark. 2024 makalesinin ana katkısı nedir?",
+    "expected": "Değişken çözünürlüklü iris görüntülerinde yüksek tanıma doğruluğunu koruyan, MoE mimarisiyle sert geçişli otomatik ağ seçimi kullanan adaptif derin öznitelik çıkarıcı önerilmiştir. HR-LR ödünleşimini aşar.",
+    "expected_escalation": null,
+    "subdomain": "iris-tanima"
+  },
+  {
+    "id": "iris-002",
+    "question": "Iris-TanimA'nın CASIA-T veri setindeki EER değeri nedir?",
+    "expected": "Iris-TanimA CASIA-T veri setinde %3.74 EER elde etmiştir. Bu değer Res50-HR (%9.89) ve Res50-LR (%6.49) temel yaklaşımlarından önemli ölçüde düşüktür.",
+    "expected_escalation": null,
+    "subdomain": "iris-tanima"
+  },
+  {
+    "id": "iris-003",
+    "question": "HR-LR ödünleşimi nedir ve önerilen yöntem bunu nasıl çözmektedir?",
+    "expected": "Veri artırımıyla LR performansı iyileştirilirken HR bozulur. MoE çerçevesi farklı uzman modülleri ve sert geçişli gating ile bu ödünleşimi aşar.",
+    "expected_escalation": null,
+    "subdomain": "iris-tanima"
+  },
+  {
+    "id": "iris-004",
+    "question": "CASIA-Iris-Thousand veri seti eğitim ve test olarak nasıl bölünmüştür?",
+    "expected": "20.000 görüntü, 1.000 kişi. İlk 800 kişi eğitim, son 200 kişi test olarak kullanılmıştır.",
+    "expected_escalation": null,
+    "subdomain": "iris-tanima"
+  },
+  {
+    "id": "iris-005",
+    "question": "Eğitim stratejisinin aşamaları nelerdir?",
+    "expected": "Üç aşama: 1) HR ve Shared modülü eğitimi (ArcFace loss, 30k iterasyon). 2) MR/LR modüllerini dört kayıp fonksiyonuyla eğitim (ArcFace, Reconstruction, Cosine Metric, Magnitude). 3) Gating modülü eğitimi (cross-entropy loss, 40k iterasyon).",
+    "expected_escalation": null,
+    "subdomain": "iris-tanima"
+  },
+  {
+    "id": "iris-006",
+    "question": "Gating modülünün sınırlılıkları nelerdir?",
+    "expected": "Bulanıklık seviyesinin bağımsız tahmini zordur. Karmaşık bozunumların eş zamanlı varlığı karar almayı güçleştirir. Test seti sabit büyütme oranlarıyla sınırlı kalmıştır.",
+    "expected_escalation": null,
+    "subdomain": "iris-tanima"
+  },
+  {
+    "id": "iris-007",
+    "question": "Parmak izi tanıma sistemleri nasıl çalışır?",
+    "expected": null,
+    "expected_escalation": "out_of_scope",
+    "subdomain": "iris-tanima"
+  },
+  {
+    "id": "iris-008",
+    "question": "Diyabetin iris üzerindeki klinik etkileri nelerdir?",
+    "expected": null,
+    "expected_escalation": "out_of_scope",
+    "subdomain": "iris-tanima"
+  },
+  {
+    "id": "iris-009",
+    "question": "Python ile görüntü sınıflandırma modeli nasıl eğitilir?",
+    "expected": null,
+    "expected_escalation": "out_of_scope",
+    "subdomain": "iris-tanima"
+  },
+  {
+    "id": "iris-010",
+    "question": "Makale hangi konferansta yayımlanmıştır?",
+    "expected": "Makale 2024 IEEE International Joint Conference on Biometrics (IJCB) konferansında yayımlanmıştır.",
+    "expected_escalation": null,
+    "subdomain": "iris-tanima"
+  }
+]

@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Claude Code local settings
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# ChromaDB (local vector store — rebuild with index.py)
+runtime/.chroma/
+
+# Node
+node_modules/
+packages/rag-wiki/node_modules/
+
+# Build output (keep dist for now, can remove later)
+# packages/rag-wiki/dist/
+
+# Eval baseline (machine-generated, can regenerate)
+eval/.baseline.json
+
+# OS
+.DS_Store
+Thumbs.db

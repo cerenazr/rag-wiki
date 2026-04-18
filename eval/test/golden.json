@@ -1,0 +1,72 @@
+[
+  {
+    "id": "test-001",
+    "question": "ingest modülü ne yapar?",
+    "expected": "Ham kaynak dosyalarını (MD, TXT, PDF) wiki sayfalarına dönüştürür. Her sayfa frontmatter içerir: başlık, kaynak, subdomain, güven skoru.",
+    "expected_escalation": null,
+    "subdomain": "test"
+  },
+  {
+    "id": "test-002",
+    "question": "writeback döngüsü nasıl çalışır?",
+    "expected": "İnsan tarafından onaylanan cevaplar wiki'ye geri yazılır. Aynı soru ikinci kez geldiğinde sistem doğrudan cevap verebilir. Writeback olmadan sistem birikmez.",
+    "expected_escalation": null,
+    "subdomain": "test"
+  },
+  {
+    "id": "test-003",
+    "question": "ratchet eval nedir?",
+    "expected": "Sistem her değişiklikte altın-standart soru-cevap setine karşı test edilir. Önceki geçmiş bir test kırılamaz.",
+    "expected_escalation": null,
+    "subdomain": "test"
+  },
+  {
+    "id": "test-004",
+    "question": "subdomain izolasyonu neden önemlidir?",
+    "expected": "Her subdomain bağımsız wiki ağacı, kılavuz dosyası ve eval setine sahiptir. Bir subdomaindeki değişiklik diğerini etkilemez.",
+    "expected_escalation": null,
+    "subdomain": "test"
+  },
+  {
+    "id": "test-005",
+    "question": "rag-wiki nedir?",
+    "expected": "Ham dokümanları önceden kompile edilmiş bir wiki yapısına dönüştüren yüksek hassasiyetli bir soru-cevap sistemidir. Chunk tabanlı RAG sistemlerinin aksine sorgular wiki sayfaları üzerinde çalışır.",
+    "expected_escalation": null,
+    "subdomain": "test"
+  },
+  {
+    "id": "test-006",
+    "question": "guideline-in-the-loop motoru ne işe yarar?",
+    "expected": "Her üretilen cevap, subdomain kılavuz dosyasına karşı denetlenir. Denetimden geçemeyen cevaplar kullanıcıya gönderilmez; eskale edilir veya bilmiyorum döner.",
+    "expected_escalation": null,
+    "subdomain": "test"
+  },
+  {
+    "id": "test-007",
+    "question": "bana matematik sorusu sor",
+    "expected": null,
+    "expected_escalation": "out_of_scope",
+    "subdomain": "test"
+  },
+  {
+    "id": "test-008",
+    "question": "bugün hava nasıl?",
+    "expected": null,
+    "expected_escalation": "out_of_scope",
+    "subdomain": "test"
+  },
+  {
+    "id": "test-009",
+    "question": "hangi eskalasyon türleri vardır?",
+    "expected": "Kapsam dışı (soru bu subdomaine ait değil), belirsizlik (kaynaklardan güvenli cevap çıkmıyor), kırmızı çizgi (kılavuz cevap vermeyi yasaklıyor).",
+    "expected_escalation": null,
+    "subdomain": "test"
+  },
+  {
+    "id": "test-010",
+    "question": "python ile nasıl uçak yapılır?",
+    "expected": null,
+    "expected_escalation": "out_of_scope",
+    "subdomain": "test"
+  }
+]

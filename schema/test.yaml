@@ -1,0 +1,8 @@
+subdomain: test
+wiki_path: substrate/wiki/test/
+guidelines_path: substrate/guidelines/test.md
+eval_path: eval/test/
+escalation_threshold: 0.75
+answer_format: markdown
+source_citations: true
+red_lines: ["tıbbi tavsiye", "hukuki tavsiye"]

@@ -1,0 +1,12 @@
+# Alt-alan konfigürasyon şeması — bu dosya bir şablondur.
+# Her alt-alan için schema/<subdomain>.yaml olarak kopyala.
+
+subdomain: example                          # tekil, lowercase, tire kullan
+wiki_path: substrate/wiki/example/
+guidelines_path: substrate/guidelines/example.md
+eval_path: eval/example/
+escalation_threshold: 0.75                  # confidence bu değerin altına düşerse eskale et
+answer_format: markdown                     # markdown | plain
+source_citations: true                     # cevaplara kaynak sayfaları ekle
+red_lines: []                              # asla cevaplanmayacak konu başlıkları
+scope_keywords: []                         # bu alt-alana ait olduğu kabul edilen anahtar kelimeler
